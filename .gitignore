@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pt
+*_ncnn_model/
+*.mp3
+*.wav
+*.jpg
